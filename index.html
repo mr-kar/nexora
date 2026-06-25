@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- TAILWIND -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+        <!-- AOS -->
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+        <title>NEXORA AGENCY</title>
+    </head>
+
+    <body class="bg-[#0A0A0A] text-white overflow-x-hidden scroll-smooth">
+
+        <!-- BACKGROUND GRID -->
+        <div
+            class="fixed inset-0 -z-10 opacity-[0.03]"
+            style="
+            background-image:
+            linear-gradient(to right, white 1px, transparent 1px),
+            linear-gradient(to bottom, white 1px, transparent 1px);
+            background-size: 80px 80px;
+        ">
+        </div>
+
+        <!-- NAVBAR -->
+        <nav
+            class="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-black/30 border-b border-white/10">
+
+            <div
+                class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+                <!-- LOGO -->
+                <h1 class="text-2xl md:text-3xl font-black tracking-[5px]">
+                    NEXORA
+                </h1>
+
+                <!-- MENU -->
+                <ul
+                    class="hidden md:flex items-center gap-10 uppercase tracking-[3px] text-sm text-gray-300">
+
+                    <li>
+                        <a href="#work" class="hover:text-white duration-300">
+                            Work
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#services"
+                            class="hover:text-white duration-300">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#about" class="hover:text-white duration-300">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#contact"
+                            class="hover:text-white duration-300">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- BUTTON -->
+                <a
+                    href="#contact"
+                    class="hidden md:block bg-white text-black px-6 py-3 rounded-full text-sm uppercase tracking-[2px] hover:scale-105 duration-300">
+
+                    Start Project
+
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- HERO -->
+        <section
+            class="min-h-screen flex items-center px-6 pt-40 pb-20 relative overflow-hidden">
+
+            <!-- BLUR -->
+            <div
+                class="absolute top-40 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-blue-500/10 blur-[150px] rounded-full">
+            </div>
+
+            <div class="max-w-7xl mx-auto w-full relative z-10">
+
+                <!-- TOP TEXT -->
+                <p
+                    data-aos="fade-up"
+                    class="uppercase tracking-[5px] text-sm text-blue-400">
+
+                    Creative Digital Agency
+
+                </p>
+
+                <!-- TITLE -->
+                <h1
+                    data-aos="fade-up"
+                    data-aos-delay="100"
+                    class="text-6xl md:text-8xl lg:text-[10rem] font-black leading-[0.9] mt-8 max-w-6xl">
+
+                    WE BUILD
+                    <br>
+                    DIGITAL
+                    <br>
+                    EXPERIENCES
+
+                </h1>
+
+                <!-- DESCRIPTION -->
+                <div
+                    class="mt-10 flex flex-col md:flex-row md:items-end md:justify-between gap-10">
+
+                    <p
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                        class="text-gray-400 text-lg leading-relaxed max-w-xl">
+
+                        We create cinematic websites, modern brands,
+                        and immersive digital experiences that help
+                        businesses stand out in the modern era.
+
+                    </p>
+
+                    <!-- BUTTONS -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="300"
+                        class="flex items-center gap-5">
+
+                        <a
+                            href="#work"
+                            class="bg-white text-black px-8 py-4 rounded-full uppercase tracking-[3px] text-sm hover:scale-105 duration-300">
+
+                            View Works
+
+                        </a>
+
+                        <a
+                            href="#contact"
+                            class="border border-white/20 px-8 py-4 rounded-full uppercase tracking-[3px] text-sm hover:bg-white hover:text-black duration-300">
+
+                            Let's Talk
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CLIENT LOGOS -->
+        <section class="px-6 py-20 border-t border-white/10">
+
+            <div class="max-w-7xl mx-auto">
+
+                <!-- TEXT -->
+                <p
+                    data-aos="fade-up"
+                    class="text-center uppercase tracking-[4px] text-sm text-gray-500">
+
+                    Trusted By Creative Brands Worldwide
+
+                </p>
+
+                <!-- LOGOS -->
+                <div
+                    class="grid grid-cols-2 md:grid-cols-5 gap-10 mt-14 items-center text-center">
+
+                    <h2
+                        data-aos="fade-up"
+                        class="text-3xl font-black text-white/20 hover:text-white duration-300">
+
+                        NOVA
+
+                    </h2>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                        class="text-3xl font-black text-white/20 hover:text-white duration-300">
+
+                        LUMIX
+
+                    </h2>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                        class="text-3xl font-black text-white/20 hover:text-white duration-300">
+
+                        VERTEX
+
+                    </h2>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="300"
+                        class="text-3xl font-black text-white/20 hover:text-white duration-300">
+
+                        ORBIT
+
+                    </h2>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="400"
+                        class="text-3xl font-black text-white/20 hover:text-white duration-300">
+
+                        SYNTH
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES -->
+        <section
+            id="services"
+            class="px-6 py-32">
+
+            <div class="max-w-7xl mx-auto">
+
+                <!-- TITLE -->
+                <div class="max-w-3xl">
+
+                    <p
+                        data-aos="fade-up"
+                        class="uppercase tracking-[5px] text-blue-400 text-sm">
+
+                        Our Services
+
+                    </p>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                        class="text-5xl md:text-7xl font-black leading-[1] mt-6">
+
+                        We Design
+                        Brands That
+                        Feel Alive.
+
+                    </h2>
+
+                </div>
+
+                <!-- GRID -->
+                <div class="grid md:grid-cols-2 gap-8 mt-20">
+
+                    <!-- CARD -->
+                    <div
+                        data-aos="fade-up"
+                        class="group bg-[#111111] border border-white/10 rounded-[35px] p-10 hover:border-blue-500/30 duration-500 relative overflow-hidden">
+
+                        <!-- GLOW -->
+                        <div
+                            class="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/5 duration-500">
+                        </div>
+
+                        <p
+                            class="text-blue-400 text-sm uppercase tracking-[3px]">
+                            01
+                        </p>
+
+                        <h3 class="text-4xl font-black mt-6">
+                            Web Design
+                        </h3>
+
+                        <p class="mt-6 text-gray-400 leading-relaxed max-w-md">
+                            Modern and cinematic websites crafted
+                            to create strong first impressions.
+                        </p>
+
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                        class="group bg-[#111111] border border-white/10 rounded-[35px] p-10 hover:border-blue-500/30 duration-500 relative overflow-hidden">
+
+                        <div
+                            class="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/5 duration-500">
+                        </div>
+
+                        <p
+                            class="text-blue-400 text-sm uppercase tracking-[3px]">
+                            02
+                        </p>
+
+                        <h3 class="text-4xl font-black mt-6">
+                            Branding
+                        </h3>
+
+                        <p class="mt-6 text-gray-400 leading-relaxed max-w-md">
+                            Visual identity systems designed
+                            to make your business unforgettable.
+                        </p>
+
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                        class="group bg-[#111111] border border-white/10 rounded-[35px] p-10 hover:border-blue-500/30 duration-500 relative overflow-hidden">
+
+                        <div
+                            class="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/5 duration-500">
+                        </div>
+
+                        <p
+                            class="text-blue-400 text-sm uppercase tracking-[3px]">
+                            03
+                        </p>
+
+                        <h3 class="text-4xl font-black mt-6">
+                            Development
+                        </h3>
+
+                        <p class="mt-6 text-gray-400 leading-relaxed max-w-md">
+                            Fast and responsive websites with
+                            modern frontend technologies.
+                        </p>
+
+                    </div>
+
+                    <!-- CARD -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="300"
+                        class="group bg-[#111111] border border-white/10 rounded-[35px] p-10 hover:border-blue-500/30 duration-500 relative overflow-hidden">
+
+                        <div
+                            class="absolute inset-0 bg-blue-500/0 group-hover:bg-blue-500/5 duration-500">
+                        </div>
+
+                        <p
+                            class="text-blue-400 text-sm uppercase tracking-[3px]">
+                            04
+                        </p>
+
+                        <h3 class="text-4xl font-black mt-6">
+                            Motion Design
+                        </h3>
+
+                        <p class="mt-6 text-gray-400 leading-relaxed max-w-md">
+                            Smooth animations and interactions
+                            that bring interfaces to life.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PROJECTS -->
+        <section
+            id="work"
+            class="px-6 py-32 bg-[#0D0D0D]">
+
+            <div class="max-w-7xl mx-auto">
+
+                <!-- TITLE -->
+                <div
+                    class="flex flex-col md:flex-row md:items-end md:justify-between gap-10">
+
+                    <div>
+
+                        <p
+                            data-aos="fade-up"
+                            class="uppercase tracking-[5px] text-blue-400 text-sm">
+
+                            Featured Works
+
+                        </p>
+
+                        <h2
+                            data-aos="fade-up"
+                            data-aos-delay="100"
+                            class="text-5xl md:text-7xl font-black leading-[1] mt-6 max-w-3xl">
+
+                            Selected
+                            Projects That
+                            Define Our Style.
+
+                        </h2>
+
+                    </div>
+
+                    <p
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                        class="text-gray-400 max-w-md leading-relaxed">
+
+                        A collection of immersive digital experiences
+                        crafted for modern brands and ambitious businesses.
+
+                    </p>
+
+                </div>
+
+                <!-- PROJECT GRID -->
+                <div class="grid md:grid-cols-2 gap-8 mt-24">
+
+                    <!-- BIG CARD -->
+                    <div
+                        data-aos="fade-up"
+                        class="group relative overflow-hidden rounded-[40px] min-h-[650px]">
+
+                        <!-- IMAGE -->
+                        <img
+                            src="project1.jpg"
+                            class="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 duration-700">
+
+                        <!-- OVERLAY -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent">
+                        </div>
+
+                        <!-- CONTENT -->
+                        <div
+                            class="absolute bottom-10 left-10 right-10 z-10">
+
+                            <p
+                                class="uppercase tracking-[3px] text-blue-400 text-sm">
+
+                                Branding • Web Design
+
+                            </p>
+
+                            <h3 class="text-5xl font-black mt-5">
+                                AETHER Studio
+                            </h3>
+
+                            <p
+                                class="mt-5 text-gray-300 max-w-md leading-relaxed">
+                                Premium visual identity and immersive
+                                website experience for a modern creative studio.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="flex flex-col gap-8">
+
+                        <!-- SMALL CARD -->
+                        <div
+                            data-aos="fade-up"
+                            data-aos-delay="100"
+                            class="group relative overflow-hidden rounded-[40px] min-h-[310px]">
+
+                            <img
+                                src="project2.jpg"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 duration-700">
+
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent">
+                            </div>
+
+                            <div
+                                class="absolute bottom-8 left-8 right-8 z-10">
+
+                                <p
+                                    class="uppercase tracking-[3px] text-blue-400 text-sm">
+
+                                    UI/UX Design
+
+                                </p>
+
+                                <h3 class="text-4xl font-black mt-4">
+                                    Fury Flow App
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+                        <!-- SMALL CARD -->
+                        <div
+                            data-aos="fade-up"
+                            data-aos-delay="200"
+                            class="group relative overflow-hidden rounded-[40px] min-h-[310px]">
+
+                            <img
+                                src="project3.jpg"
+                                class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 duration-700">
+
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent">
+                            </div>
+
+                            <div
+                                class="absolute bottom-8 left-8 right-8 z-10">
+
+                                <p
+                                    class="uppercase tracking-[3px] text-blue-400 text-sm">
+
+                                    Development
+
+                                </p>
+
+                                <h3 class="text-4xl font-black mt-4">
+                                    VERTEX Platform
+                                </h3>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROCESS -->
+        <section
+            class="px-6 py-32">
+
+            <div class="max-w-7xl mx-auto">
+
+                <!-- TITLE -->
+                <div class="max-w-3xl">
+
+                    <p
+                        data-aos="fade-up"
+                        class="uppercase tracking-[5px] text-blue-400 text-sm">
+
+                        Our Process
+
+                    </p>
+
+                    <h2
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                        class="text-5xl md:text-7xl font-black leading-[1] mt-6">
+
+                        Simple Process.
+                        Powerful Results.
+
+                    </h2>
+
+                </div>
+
+                <!-- GRID -->
+                <div class="grid md:grid-cols-4 gap-8 mt-20">
+
+                    <!-- ITEM -->
+                    <div
+                        data-aos="fade-up"
+                        class="border border-white/10 rounded-[30px] p-8 bg-[#111111]">
+
+                        <p
+                            class="text-blue-400 text-sm tracking-[3px] uppercase">
+                            Step 01
+                        </p>
+
+                        <h3 class="text-3xl font-black mt-6">
+                            Discover
+                        </h3>
+
+                        <p class="mt-5 text-gray-400 leading-relaxed">
+                            Understanding your brand,
+                            goals, and audience deeply.
+                        </p>
+
+                    </div>
+
+                    <!-- ITEM -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                        class="border border-white/10 rounded-[30px] p-8 bg-[#111111]">
+
+                        <p
+                            class="text-blue-400 text-sm tracking-[3px] uppercase">
+                            Step 02
+                        </p>
+
+                        <h3 class="text-3xl font-black mt-6">
+                            Design
+                        </h3>
+
+                        <p class="mt-5 text-gray-400 leading-relaxed">
+                            Crafting cinematic visuals
+                            and modern interfaces.
+                        </p>
+
+                    </div>
+
+                    <!-- ITEM -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                        class="border border-white/10 rounded-[30px] p-8 bg-[#111111]">
+
+                        <p
+                            class="text-blue-400 text-sm tracking-[3px] uppercase">
+                            Step 03
+                        </p>
+
+                        <h3 class="text-3xl font-black mt-6">
+                            Develop
+                        </h3>
+
+                        <p class="mt-5 text-gray-400 leading-relaxed">
+                            Building responsive websites
+                            with modern technologies.
+                        </p>
+
+                    </div>
+
+                    <!-- ITEM -->
+                    <div
+                        data-aos="fade-up"
+                        data-aos-delay="300"
+                        class="border border-white/10 rounded-[30px] p-8 bg-[#111111]">
+
+                        <p
+                            class="text-blue-400 text-sm tracking-[3px] uppercase">
+                            Step 04
+                        </p>
+
+                        <h3 class="text-3xl font-black mt-6">
+                            Launch
+                        </h3>
+
+                        <p class="mt-5 text-gray-400 leading-relaxed">
+                            Delivering polished digital
+                            experiences to the world.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- STATS -->
+        <section
+            class="px-6 py-20 border-y border-white/10 bg-[#0D0D0D]">
+
+            <div
+                class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 text-center">
+
+                <!-- ITEM -->
+                <div data-aos="fade-up">
+
+                    <h2 class="text-6xl md:text-7xl font-black text-white">
+                        120+
+                    </h2>
+
+                    <p
+                        class="mt-4 uppercase tracking-[3px] text-sm text-gray-500">
+
+                        Completed Projects
+
+                    </p>
+
+                </div>
+
+                <!-- ITEM -->
+                <div data-aos="fade-up" data-aos-delay="100">
+
+                    <h2 class="text-6xl md:text-7xl font-black text-white">
+                        50+
+                    </h2>
+
+                    <p
+                        class="mt-4 uppercase tracking-[3px] text-sm text-gray-500">
+
+                        Global Clients
+
+                    </p>
+
+                </div>
+
+                <!-- ITEM -->
+                <div data-aos="fade-up" data-aos-delay="200">
+
+                    <h2 class="text-6xl md:text-7xl font-black text-white">
+                        5Y
+                    </h2>
+
+                    <p
+                        class="mt-4 uppercase tracking-[3px] text-sm text-gray-500">
+
+                        Industry Experience
+
+                    </p>
+
+                </div>
+
+                <!-- ITEM -->
+                <div data-aos="fade-up" data-aos-delay="300">
+
+                    <h2 class="text-6xl md:text-7xl font-black text-white">
+                        98%
+                    </h2>
+
+                    <p
+                        class="mt-4 uppercase tracking-[3px] text-sm text-gray-500">
+
+                        Client Satisfaction
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section
+            class="px-6 py-32">
+
+            <div class="max-w-5xl mx-auto text-center">
+
+                <!-- TOP -->
+                <p
+                    data-aos="fade-up"
+                    class="uppercase tracking-[5px] text-blue-400 text-sm">
+
+                    Client Feedback
+
+                </p>
+
+                <!-- BIG TEXT -->
+                <h2
+                    data-aos="fade-up"
+                    data-aos-delay="100"
+                    class="text-5xl md:text-7xl font-black leading-[1.1] mt-8">
+
+                    “NEXORA transformed
+                    our brand into a
+                    modern digital experience.”
+
+                </h2>
+
+                <!-- DESC -->
+                <p
+                    data-aos="fade-up"
+                    data-aos-delay="200"
+                    class="mt-10 text-gray-400 text-xl leading-relaxed max-w-3xl mx-auto">
+
+                    Their attention to detail, cinematic visuals,
+                    and modern development approach helped us
+                    stand out in a highly competitive market.
+
+                </p>
+
+                <!-- PROFILE -->
+                <div
+                    data-aos="fade-up"
+                    data-aos-delay="300"
+                    class="mt-14 flex items-center justify-center gap-5">
+
+                    <img
+                        src="client.jpg"
+                        class="w-20 h-20 rounded-full object-cover border border-white/10">
+
+                    <div class="text-left">
+
+                        <h3 class="text-2xl font-bold">
+                            Jonathan Miller
+                        </h3>
+
+                        <p class="text-gray-500 mt-1">
+                            Founder of AETHER Studio
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BIG CTA -->
+        <section
+            id="contact"
+            class="px-6 py-40 relative overflow-hidden">
+
+            <!-- GLOW -->
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/10 blur-[180px] rounded-full">
+            </div>
+
+            <div
+                class="max-w-6xl mx-auto relative z-10 text-center">
+
+                <!-- SMALL TEXT -->
+                <p
+                    data-aos="fade-up"
+                    class="uppercase tracking-[5px] text-blue-400 text-sm">
+
+                    Start Your Project
+
+                </p>
+
+                <!-- HUGE TITLE -->
+                <h2
+                    data-aos="fade-up"
+                    data-aos-delay="100"
+                    class="text-6xl md:text-8xl lg:text-[9rem] font-black leading-[0.9] mt-10">
+
+                    LET'S BUILD
+                    <br>
+                    SOMETHING
+                    <br>
+                    GREAT.
+
+                </h2>
+
+                <!-- DESC -->
+                <p
+                    data-aos="fade-up"
+                    data-aos-delay="200"
+                    class="mt-10 text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
+
+                    We create immersive digital experiences
+                    that elevate brands and inspire audiences.
+
+                </p>
+
+                <!-- BUTTON -->
+                <div
+                    data-aos="fade-up"
+                    data-aos-delay="300"
+                    class="mt-14">
+
+                    <a
+                        href="https://wa.me/628xxxx"
+                        class="inline-flex items-center gap-3 bg-white text-black px-10 py-5 rounded-full uppercase tracking-[3px] text-sm hover:scale-105 duration-300">
+
+                        Start A Project
+
+                        <span class="text-xl">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer
+            class="px-6 py-10 border-t border-white/10">
+
+            <div
+                class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+
+                <!-- LOGO -->
+                <h2 class="text-3xl font-black tracking-[5px]">
+                    NEXORA
+                </h2>
+
+                <!-- MENU -->
+                <ul
+                    class="flex flex-wrap justify-center gap-8 uppercase tracking-[3px] text-sm text-gray-400">
+
+                    <li>
+                        <a href="#" class="hover:text-white duration-300">
+                            Instagram
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="hover:text-white duration-300">
+                            Behance
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="hover:text-white duration-300">
+                            Dribbble
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="hover:text-white duration-300">
+                            LinkedIn
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- COPYRIGHT -->
+                <p class="text-gray-500 text-sm">
+                    © 2026 NEXORA Agency.
+                </p>
+
+            </div>
+
+        </footer>
+
+        <!-- AOS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+        <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+
+    </body>
+</html>
